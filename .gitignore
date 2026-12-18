@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Private documents / local tooling
+README.local.md
+*.pdf
+*.tex
+*.aux
+*.log
+*.out
+.DS_Store
+
+# Pipeline & test output
+test-results/
+_site/
+.venv/
+__pycache__/
+.pytest_cache/
+coverage/
